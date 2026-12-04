@@ -13,7 +13,7 @@ Logitech과 제휴하거나 Logitech이 제공하는 앱은 아닙니다. 제품
 - Android에 Bluetooth로 페어링한 호환 기기를 사용합니다. 앱은 시스템에 등록된 기기 목록에서 전환 대상을 선택합니다.
 - 기기의 전환 기능과 연결 방식이 이 앱의 통신 방식과 호환돼야 합니다. Bluetooth로 연결된다는 이유만으로 모든 제품을 지원하는 것은 아닙니다.
 - 현재 구현은 Bluetooth 직접 연결을 대상으로 합니다. USB 수신기 제어는 구현돼 있지 않습니다.
-- APK는 실험판으로 배포합니다. 현재 확인 중인 동작은 각 릴리즈 설명을 확인해 주세요.
+- 일상 사용에는 최신 정식 릴리즈의 APK를 설치해 주세요.
 
 ## 설치와 처음 사용하기
 
@@ -21,7 +21,8 @@ Logitech과 제휴하거나 Logitech이 제공하는 앱은 아닙니다. 제품
 2. Android의 Bluetooth 설정에서 사용할 기기를 페어링합니다.
 3. 앱을 열고 주변 기기 권한을 허용합니다.
 4. 기기 선택 화면에서 앱이 제어할 마우스와 키보드를 선택합니다.
-5. 홈의 채널 버튼을 눌러 수동 전환하거나, 연결된 키보드의 Easy-Switch 키를 사용합니다.
+5. 마우스가 키보드를 따라가게 하려면 키보드 카드에서 **전환 기준 등록**을 누르고 Android의 등록 요청을 승인합니다. 등록한 카드에는 **전환 기준 기기**가 표시됩니다.
+6. 홈의 채널 버튼을 눌러 수동 전환하거나, 연결된 키보드의 Easy-Switch 키를 사용합니다.
 
 같은 앱 패키지와 서명으로 만든 배포 APK는 기존 설치본 위에 업데이트할 수 있습니다. 다른 서명의 개발용 APK는 배포 APK 위에 업데이트 설치할 수 없습니다.
 
@@ -29,7 +30,7 @@ Logitech과 제휴하거나 Logitech이 제공하는 앱은 아닙니다. 제품
 
 ### 키보드 따라가기
 
-앱은 연결된 선택 키보드의 전환 신호를 감시하고, 신호를 받으면 선택한 마우스에 같은 채널로 전환하도록 명령합니다. 앱 화면을 열면 따라가기 서비스를 시작하며, 재부팅이나 앱 업데이트 뒤에도 서비스를 다시 시작하도록 구성돼 있습니다. 권한과 Android의 서비스 실행 조건을 충족해야 동작합니다.
+Android가 등록한 전환 기준 키보드의 연결을 앱에 알리면 앱이 그 키보드의 채널 전환을 감지해 선택한 마우스를 같은 채널로 보냅니다. 기존 정식판에서 업데이트한 경우에도 처음 한 번 키보드를 전환 기준으로 등록해 주세요. 별도로 설치한 동시 전환 시험판의 등록은 정식 앱에서 다시 승인해야 합니다.
 
 키보드가 앱의 감시 연결과 무관하게 자체적으로 전환되는 동작은 그대로 유지됩니다. 연결되지 않았다고 확인된 마우스는 이번 따라가기 대상과 결과에서 제외합니다.
 
@@ -93,7 +94,7 @@ Logitech과 제휴하거나 Logitech이 제공하는 앱은 아닙니다. 제품
 - 앱 설정의 **켜기**를 사용합니다.
 - Easy Switch 앱 화면에서 마우스 좌우 버튼을 함께 눌러 포인터 위치에 표시할 수 있습니다. 다른 앱에서 전역으로 입력을 가로채는 기능은 아닙니다.
 
-버튼을 표시할 조건이 갖춰지지 않았으면 알림이나 타일은 앱을 엽니다. 플로팅 기능이 켜진 상태에서 앱 알림이 삭제되면 다시 표시하도록 구성돼 있지만, 사용자가 시스템에서 알림 자체를 차단한 상태까지 해제하지는 않습니다.
+버튼을 표시할 조건이 갖춰지지 않았으면 알림이나 타일은 앱을 엽니다. 홈 버튼이 숨겨져 있으면 복원 알림이 표시되고, 버튼을 다시 표시하면 알림은 사라집니다. 마우스 따라가기는 상시 알림 없이 동작합니다.
 
 ## 권한과 시스템 알림
 
@@ -168,7 +169,7 @@ This app is not affiliated with Logitech and is not provided by Logitech. Produc
 - The app works with compatible devices paired to Android over Bluetooth. You pick the devices to control from the list of devices registered in the system.
 - A device's switching feature and connection method must be compatible with this app's communication method. Being connected over Bluetooth alone does not mean every product is supported.
 - The current implementation targets direct Bluetooth connections. Controlling devices through a USB receiver is not implemented.
-- APKs are distributed as experimental builds. Check each release's notes for the behavior currently under evaluation.
+- For everyday use, install the APK from the latest stable release.
 
 ## Installation and first use
 
@@ -176,7 +177,8 @@ This app is not affiliated with Logitech and is not provided by Logitech. Produc
 2. Pair the devices you want to use in Android's Bluetooth settings.
 3. Open the app and allow the nearby devices permission.
 4. On the device selection screen, choose the mouse and keyboard the app should control.
-5. Tap a channel button on Home to switch manually, or use the Easy-Switch key on a connected keyboard.
+5. To make the mouse follow a keyboard, tap **Set as source** on its card and approve the Android registration prompt. The card then shows **Switch source**.
+6. Tap a channel button on Home to switch manually, or use the Easy-Switch key on a connected keyboard.
 
 A release APK built with the same package name and signature can be installed as an update over an existing install. A development APK with a different signature cannot be installed as an update over a release APK.
 
@@ -184,7 +186,7 @@ A release APK built with the same package name and signature can be installed as
 
 ### Keyboard follow
 
-The app watches the switch signal of the selected, connected keyboards. When it receives a signal, it tells the selected mice to switch to the same channel. Opening the app screen starts the follow service, and the service is configured to start again after a reboot or an app update. It works only when the required permissions and Android's service execution conditions are met.
+When Android reports that a registered switch source is present, the app watches that keyboard for channel changes and sends the selected mice to the same channel. After updating from an earlier stable version, register each source keyboard once. If you used the separate trial app, approve registration again in the stable app.
 
 The keyboard's own switching works independently of the app's watching connection. Mice confirmed to be not connected are excluded from that follow action and its result.
 
@@ -248,7 +250,7 @@ While the button is actually displayed, the settings row shows **In use**. If it
 - Use **Turn on** in the app settings.
 - On the Easy Switch app screen, press the left and right mouse buttons together to show it at the pointer position. This does not capture input globally in other apps.
 
-If the conditions to show the button are not met, the notification or tile opens the app. When the floating feature is on and the app notification is dismissed, the app is configured to post it again, but it does not override a state where you have blocked the notification itself in system settings.
+If the conditions to show the button are not met, the notification or tile opens the app. A recovery notification is available while the floating button is hidden and disappears once the button is visible. Mouse following runs without a persistent notification.
 
 ## Permissions and system notifications
 
