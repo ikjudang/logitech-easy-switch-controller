@@ -30,9 +30,9 @@ Logitech과 제휴하거나 Logitech이 제공하는 앱은 아닙니다. 제품
 
 ### 키보드 따라가기
 
-Android가 등록한 전환 기준 키보드의 연결을 앱에 알리면 앱이 그 키보드의 채널 전환을 감지해 선택한 마우스를 같은 채널로 보냅니다. 기존 정식판에서 업데이트한 경우에도 처음 한 번 키보드를 전환 기준으로 등록해 주세요. 별도로 설치한 동시 전환 시험판의 등록은 정식 앱에서 다시 승인해야 합니다.
+Android가 등록한 전환 기준 키보드의 연결을 앱에 알리면 앱이 그 키보드의 채널 전환을 감지해 선택한 마우스를 같은 채널로 보냅니다. 키보드 카드에 **전환 기준 기기**가 표시되면 등록이 끝난 상태입니다. 별도로 설치한 동시 전환 시험판에서만 등록했다면 정식 앱에서도 등록해 주세요.
 
-키보드가 앱의 감시 연결과 무관하게 자체적으로 전환되는 동작은 그대로 유지됩니다. 연결되지 않았다고 확인된 마우스는 이번 따라가기 대상과 결과에서 제외합니다.
+키보드가 채널을 바꾼 직후 선택한 마우스가 뒤늦게 Android에 연결되어도 같은 채널로 따라갑니다. 기다리는 동안 키보드가 Android로 돌아오거나 새 전환을 시작하면 이전 요청을 취소합니다. 키보드 자체의 채널 전환은 앱과 독립적으로 동작합니다.
 
 ### 앱에서 함께 전환하기
 
@@ -186,9 +186,9 @@ A release APK built with the same package name and signature can be installed as
 
 ### Keyboard follow
 
-When Android reports that a registered switch source is present, the app watches that keyboard for channel changes and sends the selected mice to the same channel. After updating from an earlier stable version, register each source keyboard once. If you used the separate trial app, approve registration again in the stable app.
+When Android reports that a registered switch source is present, the app watches that keyboard for channel changes and sends the selected mice to the same channel. A keyboard card labeled **Switch source** is already registered. If you registered the keyboard only in the separate trial app, register it in the stable app as well.
 
-The keyboard's own switching works independently of the app's watching connection. Mice confirmed to be not connected are excluded from that follow action and its result.
+A selected mouse that connects to Android shortly after the keyboard switches can still follow it to the same channel. If the keyboard returns to Android or you start another switch while the app waits, the app cancels the earlier request. The keyboard can switch channels independently of the app.
 
 ### Switching together from the app
 
